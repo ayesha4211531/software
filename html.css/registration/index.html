@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #8ccee6, #1ea0c6);
+}
+
+
+.container{
+    width:420px;
+    margin:60px auto;
+    background:#e6e6e6;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+
+.container h2{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:32px;
+}
+
+
+.container input,
+.container select,
+.container textarea{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border:none;
+    border-radius:6px;
+    background:#cfcfcf;
+    font-size:18px;
+}
+
+
+.container textarea{
+    height:80px;
+    resize:none;
+}
+
+
+.button-box{
+    text-align:center;
+    margin-top:15px;
+}
+
+.button-box button{
+    background:#0f6a8b;
+    color:white;
+    border:none;
+    padding:12px 40px;
+    font-size:18px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.button-box button:hover{
+    background:#0b4f68;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Registration Form</h2>
+
+    <form>
+
+        <input type="text" placeholder="Name*" required>
+
+        <input type="email" placeholder="Email*" required>
+
+        <input type="text" placeholder="Phone*" required>
+
+        <select required>
+            <option value="">Subject*</option>
+            <option>General Inquiry</option>
+            <option>Support</option>
+            <option>Feedback</option>
+        </select>
+
+        <textarea placeholder="Message*" required></textarea>
+
+        <div class="button-box">
+            <button type="submit">Submit</button>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>

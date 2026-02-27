@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: #ddd;
+    padding: 100px;
+}
+.state {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    
+    gap: 10px;
+}
+.box {
+    flex: 1;
+    border: 2px solid rgb(209, 202, 202);
+    background-color: rgb(255, 238, 215);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+}

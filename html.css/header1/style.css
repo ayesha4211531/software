@@ -1,0 +1,63 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:400px;
+    margin:40px auto;
+    border:3px solid #ccc;
+    padding:10px;
+    background:white;
+}
+
+
+header{
+    background:#bcdff1;
+    padding:15px;
+    text-align:center;
+    font-weight:bold;
+}
+nav{
+    background:#f6b6c1;
+    padding:10px;
+    text-align:center;
+    margin-top:5px;
+}
+
+
+.main{
+    display:flex;
+    margin-top:5px;
+}
+
+
+.left{
+    width:65%;
+}
+
+section{
+    background:#d9f2a3;
+    padding:30px;
+    margin-bottom:5px;
+}
+article{
+    background:#d8c8f0;
+    padding:30px;
+}
+
+
+aside{
+    width:35%;
+    background:#f3e3a1;
+    padding:30px;
+    margin-left:5px;
+}
+
+
+footer{
+    background:#b8f1d1;
+    padding:15px;
+    text-align:center;
+    margin-top:5px;
+}
